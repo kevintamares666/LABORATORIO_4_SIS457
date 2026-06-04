@@ -1,0 +1,8 @@
+# Unreal Engine ignorar
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
